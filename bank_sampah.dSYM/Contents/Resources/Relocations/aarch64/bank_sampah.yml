@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/sparkly64/Desktop/tugas_besar_alpro/bank_sampah'
+relocations:     []
+...
